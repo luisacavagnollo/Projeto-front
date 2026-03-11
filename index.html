@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coleta segura</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <header class="main-header">  <!--alinha os elementos horizontal-->
+        <div class="header-container">
+            <div class="menu-icon" onclick="toggleMenu()" style="cursor: pointer;"> Serviços e Informações</div>
+            <nav class="nav-links"> <!--agrupar os links-->
+                <a href="coleta.html" target="_blank" rel="externos">Solicitação de coleta</a>
+                <a href="denuncia.html" target="_blank" rel="externos">Denúncia</a>
+            </nav>
+            <button class="btn-entrar" onclick="location.href='login.html'">
+                Entrar
+            </button>
+        </div>
+    </header>
+    <div id="sideMenu" class="sidebar">
+        <div class="sidebar-header">
+            <button class="btn-close" onclick="toggleMenu()">&times;</button>
+        </div>
+
+
+    </div>
+    <main class="hero-section">
+        <div class="search-container">
+            <input type="text" id="searchInput" placeholder="O que você procura?">
+            <button onclick="buscar()"><i class="fas fa-search"></i></button>
+        </div>
+
+        <h1 class="section-title">Serviços para você</h1>
+
+        <div class="content-grid"> <!--dividir a tela em duas colunas iguais-->
+            <section class="card-column">
+                <h3> MAIS ACESSADOS</h3>
+                <ul class="service-list">
+                    <li><span>1</span> Onde descartar óleo usado</li>
+                    <li><span>2</span> Como denunciar descarte irregular</li>
+                    <li><span>3</span> Pontos de descarte perto da minha casa</li>
+                    <li><span>4</span> Como solicitar coleta de sofá</li>
+                </ul>
+            </section>
+
+            <section class="card-column">
+                <h3> DESTAQUE</h3>
+                <ul class="highlight-list">
+                    <li>Por que o descarte correto é importante</li>
+                    <li>Entenda os riscos ao meio ambiente</li>
+                    <li class="new-tag">Consulte lugares para descarte de eletrônicos</li>
+                    <li>Denúncia segura</li>
+                </ul>
+            </section>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

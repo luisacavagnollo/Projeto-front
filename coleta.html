@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solicitação de Coleta</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="header-container">
+            <div class="menu-icon">
+                Solicitação de Coleta
+            </div>
+        </div>
+    </header>
+
+    <main class="form-container">
+        <form id="coletaform">
+            <section class="form-section">
+                <h3>Informações para solicitação</h3>
+                <div class="input-group">
+                    <input type="text" placeholder="Nome completo*" required>
+                    <input type="text" placeholder="CPF*" required>
+                </div>
+                <div class="input-group">
+                    <input type="email" placeholder="E-mail*"required>
+                    <input type="tel" placeholder="Telefone*"required>
+                    <input type="text" placeholder="CEP*"required>
+                </div>
+                <div class="input-group">
+                    <input type="text" placeholder="Cidade*" required>
+                    <input type="text" placeholder="Bairro*" required>
+                </div>
+                <div class="input-group">
+                    <input type="text" placeholder="Rua*"required>
+                    <input type="text" placeholder="Número*" required>
+                    <input type="text"placeholder="Complemento">
+                </div>
+                <div class="input-group">
+                    <input type="text" placeholder="Item a ser coletado*">
+                </div>
+                <div class="input-group"> 
+                     <input type="text" placeholder="Datas disponiveis*" onfocus="(this.type='date')">
+                    <input type="text" placeholder="Horários disponíveis*" onfocus="(this.type='time')">
+                </div>
+            </section>
+            <button type="submit" class="btn-submit">Fazer solicitação</button>
+        </form>
+    </main>
+</body>
+</html>

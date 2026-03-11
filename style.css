@@ -1,0 +1,199 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f8f9fa;
+}
+
+/* Header */
+.main-header {
+    background-color: white;
+    padding: 15px 5%;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu-icon {
+    font-weight: bold;
+    color: #333;
+    font-size: 1.2rem;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #154ca1;
+    margin-right: 20px;
+    font-size: 0.9rem;
+}
+
+.btn-entrar {
+    background-color: #154ca1;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Barra de pesquisa */
+.hero-section {
+    padding: 40px 10%;
+    text-align: center;
+}
+
+.search-container {
+    background: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    max-width: 800px;
+    margin: 0 auto 50px;
+    border: 1px solid #ddd;
+}
+
+.search-container input {
+    flex: 1;
+    border: none;
+    outline: none;
+    font-size: 1rem;
+    padding: 10px;
+}
+
+/* Grid de Conteúdo */
+.section-title {
+    font-size: 2rem;
+    color: #333;
+    margin-bottom: 40px;
+}
+
+.content-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.card-column {
+    background: white;
+    padding: 20px;
+    border-radius: 4px;
+    text-align: left;
+    border-top: 1px solid #eee;
+}
+
+.card-column h3 {
+    font-size: 0.8rem;
+    color: #666;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+}
+
+.service-list li, .highlight-list li {
+    list-style: none;
+    padding: 15px 0;
+    border-bottom: 1px solid #f0f0f0;
+    color: #154ca1;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.service-list li span {
+    color: #ccc;
+    margin-right: 15px;
+    font-weight: bold;
+}
+
+.new-tag span {
+    background: #28a745;
+    color: white;
+    font-size: 0.7rem;
+    padding: 2px 6px;
+    border-radius: 4px;
+    margin-left: 10px;
+}
+
+.form-container {
+    padding: 30px 10%;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.form-section {
+    margin-bottom: 30px;
+}
+
+.form-section h3 {
+    color: #154ca1;
+    font-size: 0.9rem;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 5px;
+}
+
+/* Inputs em Grade */
+.input-group {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.input-group input {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background: #fff;
+}
+
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-bottom: 15px;
+    resize: vertical;
+}
+
+/* Área de Upload */
+.upload-area {
+    border: 2px dashed #154ca1;
+    padding: 30px;
+    text-align: center;
+    border-radius: 8px;
+    color: #154ca1;
+    background: #f0f4f9;
+}
+
+.upload-area i {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.btn-submit {
+    width: 100%;
+    background-color: #154ca1;
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 25px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.btn-submit:hover {
+    background-color: #0d367a;
+}
